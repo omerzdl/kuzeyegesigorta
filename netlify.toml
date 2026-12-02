@@ -1,0 +1,10 @@
+[build]
+  publish = "."
+  # Prebuilt static site — no compile step
+  command = "exit 0"
+
+# SPA fallback. Netlify Forms still intercepts POST for the detected "teklif" form.
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200
